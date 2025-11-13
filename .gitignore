@@ -1,0 +1,14 @@
+﻿# local virtualenvs
+myenv/
+venv/
+env/
+# dotenv
+.env
+# caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# OS/build
+.DS_Store
+Thumbs.db
