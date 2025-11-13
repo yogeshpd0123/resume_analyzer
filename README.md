@@ -81,4 +81,5 @@ Upload a resume, paste a job description, and let the AI analyze your resume for
 
 ![alt text](assets/ui.png)
 ![alt text](assets/image.png)
+![alt text](assets/output.png)
 ![alt text](assets/flowchart.png)
