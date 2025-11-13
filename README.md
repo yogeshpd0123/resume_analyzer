@@ -79,3 +79,6 @@ http://localhost:8501
  Now you’re all set!
 Upload a resume, paste a job description, and let the AI analyze your resume for job-fit and provide suggestions. 
 
+![alt text](assets/ui.png)
+![alt text](assets/image.png)
+![alt text](assets/flowchart.png)
